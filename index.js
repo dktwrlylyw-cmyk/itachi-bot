@@ -19,8 +19,7 @@ const client = new Client({
   // يعمل مع الجميع (Public)
 
   owners: [
-
-    {
+{
 
       name: "itatchi",
 
@@ -29,8 +28,7 @@ const client = new Client({
       jid: "201146100465@s.whatsapp.net"
 
     },
-
-    {
+{
 
       name: "itachi",
 
@@ -38,48 +36,7 @@ const client = new Client({
 
       jid: "201146100465@s.whatsapp.net"
 
-    },
-
-    {
-
-      name: "𝑨𝒉𝒎𝒆𝒅 𝑨𝒃𝒅𝒆𝒍𝒃𝒂𝒔𝒆𝒕",
-
-      jid: "201121023077@s.whatsapp.net",
-
-      lid: "88111673528503@lid"
-
-    },
-
-    {
-
-      name: "عمر",
-
-      jid: "249960405488@s.whatsapp.net",
-
-      lid: "263251866693756@lid"
-
-    },
-
-    {
-
-      name: "Yasin",
-
-      jid: "33641990300@s.whatsapp.net",
-
-      lid: "144401850482738@lid"
-
-    },
-
-    {
-
-      name: "احمد",
-
-      jid: "36308782706@s.whatsapp.net",
-
-      lid: "26766957621407@lid"
-
     }
-
   ],
 
   settings: {
