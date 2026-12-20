@@ -1,0 +1,47 @@
+const handler = async (m, { conn, text, bot, isAdmin, isBotAdmin }) => {
+    if (!m.isGroup) return m.reply("❌ هذا الأمر يعمل في المجموعات فقط.");
+    if (!isAdmin) return m.reply("❌ هذا الأمر للأدمن فقط.");
+    if (!isBotAdmin) return m.reply("❌ يجب أن يكون البوت أدمن.");
+
+    const isOwner = (jid) => {
+        return bot?.config?.owners?.some(owner =>
+            owner.jid === jid || owner.lid === jid
+        );
+    };
+
+    let user =
+        m.quoted?.sender ||
+        m.mentionedJid?.[0] ||
+        (text ? text.replace(/\D/g, "") + "@s.whatsapp.net" : null);
+
+    if (!user) {
+        return m.reply("❌ اعمل ريبلاي، أو منشن، أو اكتب الرقم.");
+    }
+
+    if (isOwner(user)) {
+        return m.reply("🛡️ المطور لديه جميع الصلاحيات بالفعل.");
+    }
+
+    try {
+        await m.react("👑");
+
+        await conn.groupParticipantsUpdate(
+            m.chat,
+            [user],
+            "promote"
+        );
+
+        await m.reply("👑 تم رفع العضو إلى مشرف بنجاح.");
+    } catch (e) {
+        console.error(e);
+        m.reply("❌ فشل في رفع العضو.");
+    }
+};
+
+handler.help = ["رفع"];
+handler.tags = ["admin"];
+handler.command = ["رفع"];
+handler.admin = true;
+handler.botAdmin = true;
+
+export default handler;

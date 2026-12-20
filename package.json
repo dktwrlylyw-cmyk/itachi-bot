@@ -1,0 +1,45 @@
+{
+  "name": "Pomni AI",
+  "version": "2.0.0",
+  "description": "Simple WhatsApp bot, Modified by VENi - youssefv",
+  "main": "pella-start.js",
+  "type": "module",
+  "scripts": {
+    "start": "node pella-start.js"
+  },
+  "keywords": [
+    "whatsapp-bot",
+    "pomni-ai"
+  ],
+  "author": "VENi - youssefv",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.0",
+    "canvas": "^2.11.2",
+    "cheerio": "1.0.0-rc.12",
+    "chess.js": "^1.0.0",
+    "chokidar": "^5.0.0",
+    "discord.js": "^14.27.0",
+    "file-type": "^18.0.0",
+    "fluent-ffmpeg": "^2.1.3",
+    "form-data": "^4.0.5",
+    "jszip": "^3.10.1",
+    "meowsab": "https://github.com/deveni0/ws/tarball/main",
+    "pidusage": "^3.0.2",
+    "qs": "*",
+    "sharp": "https://github.com/deveni0/sharp-tmx/tarball/main",
+    "telegraf": "^4.16.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0",
+    "wa-sticker-formatter": "^4.3.2"
+  },
+  "overrides": {
+    "sharp": "https://github.com/deveni0/sharp-tmx/tarball/main",
+    "*": {
+      "sharp": "https://github.com/deveni0/sharp-tmx/tarball/main"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
