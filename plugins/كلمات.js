@@ -1,5 +1,5 @@
 // كود بحث عن كلمات الأغاني متوافق مع meowsab
-// الحقوق والترتيب: Ahmed Abdelbaset
+// الحقوق والترتيب: Medo Medo
 
 import axios from 'axios'
 

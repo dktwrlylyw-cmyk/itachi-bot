@@ -31,6 +31,6 @@ END:VCARD`;
   }, { quoted })
 };
 
-handler.command = /^(احمد|مطور|المطور)$/i;
+handler.command = /^(ميدو|مطور|المطور)$/i;
 
 export default handler;

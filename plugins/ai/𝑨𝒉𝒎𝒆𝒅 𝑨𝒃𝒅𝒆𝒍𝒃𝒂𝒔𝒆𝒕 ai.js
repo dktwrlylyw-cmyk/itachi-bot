@@ -113,8 +113,8 @@ ${text}
   }
 };
 
-handler.command = ["احمد", "أحمد", "ahmed", "ai"];
+handler.command = ["ميدو", "أحمد", "ahmed", "ai"];
 handler.category = "ai";
-handler.usage = ["احمد <رسالة>"];
+handler.usage = ["ميدو <رسالة>"];
 
 export default handler;

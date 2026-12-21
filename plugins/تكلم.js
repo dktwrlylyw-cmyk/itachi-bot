@@ -83,7 +83,7 @@ const VOICES = [
     { id: 72, name: 'Talal', name_ar: 'طلال', gender: 'male' },
     { id: 73, name: 'Abdulla', name_ar: 'عبدالله', gender: 'male' },
     { id: 74, name: 'Suhail', name_ar: 'سهيل', gender: 'male' },
-    { id: 75, name: 'Ahmed', name_ar: 'أحمد', gender: 'male' },
+    { id: 75, name: 'Medo', name_ar: 'أحمد', gender: 'male' },
     { id: 76, name: 'Amna', name_ar: 'آمنة', gender: 'female' },
     { id: 77, name: 'Dalal', name_ar: 'دلال', gender: 'female' },
     { id: 78, name: 'Badr', name_ar: 'بدر', gender: 'male' },

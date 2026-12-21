@@ -1,4 +1,4 @@
-import fs from "fs";
+import fs from "fs"
 import path from "path";
 
 const group = async (ctx, event, eventType) => {
@@ -61,13 +61,13 @@ const group = async (ctx, event, eventType) => {
         await ctx.sock.sendButton(event.chat, {
             imageUrl: img,
             bodyText: txt,
-            footerText: "𝑨𝒉𝒎𝒆𝒅 𝑨𝒃𝒅𝒆𝒍𝒃𝒂𝒔𝒆𝒕",
+            footerText: "𝐻𝐴𝑀𝑂 🌹𝑛🌹",
             buttons: [],
             mentions: author
                 ? [author, ...participants]
                 : participants,
             newsletter: {
-                name: '🕸𝕴𝕿𝕬𝕮𝕳𝕴_𝕭𝖔𝖙🕸',
+                name: '🕸𝑚𝑒𝑑𝑜__𝑏𝑜𝑡🕸',
                 jid: '120363429927228603@newsletter'
             },
             interactiveConfig: {
@@ -113,7 +113,7 @@ END:VCARD`,
 
         owner: `*❍━━━══━━❪🕸❫━━══━━━❍*
 \`الأمر ده للمطورين فقط\` 🔱
-> *مفيش مطورين غير احمد يفقير*
+> *مفيش مطورين غير محمد يفقير*
 *❍━━━══━━❪🕸❫━━══━━━❍*`,
 
         group: `*❍━━━══━━❪🕸❫━━══━━━❍*
@@ -157,11 +157,11 @@ END:VCARD`,
         await conn.sendButton(msg.chat, {
             imageUrl: "https://i.postimg.cc/7LzHR7PG/Screenshot-20260923-144956.jpg",
             bodyText: messages[checkType],
-            footerText: "𝑨𝒉𝒎𝒆𝒅 𝑨𝒃𝒅𝒆𝒍𝒃𝒂𝒔𝒆𝒕",
+            footerText: "𝑚𝑒𝑑𝑜 🌹𝑛🌹",
             buttons: [],
             mentions: [msg.sender],
             newsletter: {
-                name: '🕸𝕴𝕿𝕬𝕮𝕳𝕴_𝕭𝖔𝖙🕸',
+                name: '🕸ℎ𝑎𝑚𝑜_𝑏𝑜𝑡🕸',
                 jid: '120363429927228603@newsletter'
             },
             interactiveConfig: {

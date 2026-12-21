@@ -1,9 +1,8 @@
 import { areJidsSameUser } from "@whiskeysockets/baileys";
 
 const ELITE_MEMBERS = [
-    "963983064474@s.whatsapp.net",
-    "212603338577@s.whatsapp.net",
-    "212637196664@s.whatsapp.net"
+    "201121023077@s.whatsapp.net",
+    "201146100465@s.whatsapp.net",
 ];
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));

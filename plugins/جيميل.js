@@ -1,6 +1,6 @@
 // كود مولد البريد المؤقت (Temp Mail)
 // متوافق مع مكتبة meowsab
-// الحقوق والتطوير: Ahmed Abdelbaset
+// الحقوق والتطوير: Medo Medo
 
 import axios from 'axios'
 

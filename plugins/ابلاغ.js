@@ -1,6 +1,6 @@
 // كود الإبلاغ الجماعي عن الأرقام من البوت الرئيسي وجميع البوتات الفرعية (Sub-Bots)
 // متوافق مع مكتبة meowsab
-// الحقوق والتطوير: Ahmed Abdelbaset
+// الحقوق والتطوير: Medo Medo
 
 const handler = async (m, { conn, text }) => {
     if (!text) {
